@@ -1,6 +1,6 @@
 name: farsirouter-provider
 kind: model-provider
-version: 1.0.0
+version: 1.1.0
 description: FarsiRouter - Claude, GPT, Gemini, DeepSeek, Kimi, GLM and Qwen chat models through one OpenAI-compatible key, paid in Toman
 author: FarsiRouter
 requires_hermes: ">=0.23.0"
